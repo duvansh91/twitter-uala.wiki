@@ -21,6 +21,9 @@ Este proyecto es una **API** similar a Twitter con las siguientes funcinalidades
 ![timeline](https://github.com/user-attachments/assets/fdd368a7-e992-4658-b4ba-9752e32d641b)
 
 
+---
 
+# Modelo de datos:
+![modelo-datos](https://github.com/user-attachments/assets/3cd289d1-e3a6-48e4-8ce7-66883d2afe4c)
 
 
