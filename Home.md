@@ -8,7 +8,7 @@ Este proyecto es una **API** similar a Twitter con las siguientes funcinalidades
 
 ---
 
-### Diagrama de componentes por caso de uso:
+# Diagrama de componentes por caso de uso:
 
 ## Publicar.
 ![publicar_tweet](https://github.com/user-attachments/assets/6f3cdf39-6b3f-4695-be64-93d4f9142948)
